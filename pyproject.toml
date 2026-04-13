@@ -55,7 +55,7 @@ dependencies = [
 
 [project.optional-dependencies]
 # LLM provider add-ons
-anthropic = ["langchain-anthropic>=0.2"]
+anthropic = ["langchain-anthropic>=1.4.0"]
 google    = ["langchain-google-genai>=2.0"]
 ollama    = ["langchain-ollama>=0.2"]
 
@@ -74,7 +74,7 @@ telegram = ["telethon>=1.36"]
 
 # All optional providers bundled
 full = [
-  "langchain-anthropic>=0.2",
+  "langchain-anthropic>=1.4.0",
   "langchain-google-genai>=2.0",
   "langchain-ollama>=0.2",
   "qdrant-client>=1.9",
